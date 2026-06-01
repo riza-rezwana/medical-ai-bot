@@ -1,0 +1,119 @@
+{
+  "napa": {
+    "brand_name": "Napa",
+    "generic_name": "acetaminophen",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "strength": "500 mg Tablet",
+    "price": "৳1.20",
+    "indications": ["fever", "headache", "body pain", "toothache"],
+    "default_dosage": "Adults: 1-2 tablets every 4-6 hours as needed. Maximum 8 tablets (4,000 mg) per day."
+  },
+  "napa extra": {
+    "brand_name": "Napa Extra",
+    "generic_name": "acetaminophen caffeine",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "strength": "500 mg + 65 mg Tablet",
+    "price": "৳2.50",
+    "indications": ["severe headache", "migraine", "fever", "toothache"],
+    "default_dosage": "Adults: 1-2 tablets every 4-6 hours. Maximum 8 tablets per day."
+  },
+  "ace": {
+    "brand_name": "Ace",
+    "generic_name": "acetaminophen",
+    "manufacturer": "Square Pharmaceuticals PLC",
+    "strength": "500 mg Tablet",
+    "price": "৳1.20",
+    "indications": ["fever", "headache", "body pain"],
+    "default_dosage": "Adults: 1-2 tablets every 4-6 hours as needed. Maximum 4,000 mg per day."
+  },
+  "seclo": {
+    "brand_name": "Seclo 20",
+    "generic_name": "omeprazole",
+    "manufacturer": "Square Pharmaceuticals PLC",
+    "strength": "20 mg Capsule",
+    "price": "৳7.00",
+    "indications": ["acidity", "heartburn", "gastric ulcer", "gerd", "stomach burn"],
+    "default_dosage": "Adults: 1 capsule daily, taken 30 minutes before a meal."
+  },
+  "sergel": {
+    "brand_name": "Sergel 20",
+    "generic_name": "rabeprazole",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "strength": "20 mg Capsule",
+    "price": "৳8.00",
+    "indications": ["acidity", "gastric", "heartburn", "stomach ulcer"],
+    "default_dosage": "Adults: 1 capsule 1-2 times daily before meals."
+  },
+  "alatrol": {
+    "brand_name": "Alatrol",
+    "generic_name": "cetirizine",
+    "manufacturer": "Square Pharmaceuticals PLC",
+    "strength": "10 mg Tablet",
+    "price": "৳4.00",
+    "indications": ["allergic rhinitis", "runny nose", "sneezing", "itching", "skin allergy"],
+    "default_dosage": "Adults and children over 6 years: 1 tablet daily at bedtime."
+  },
+  "fenadin": {
+    "brand_name": "Fenadin 120",
+    "generic_name": "fexofenadine",
+    "manufacturer": "Renata Limited",
+    "strength": "120 mg Tablet",
+    "price": "৳9.00",
+    "indications": ["allergy", "sneezing", "runny nose", "watery eyes", "itching"],
+    "default_dosage": "Adults: 1 tablet daily."
+  },
+  "fexo": {
+    "brand_name": "Fexo 120",
+    "generic_name": "fexofenadine",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "strength": "120 mg Tablet",
+    "price": "৳9.00",
+    "indications": ["allergy", "sneezing", "runny nose", "itching"],
+    "default_dosage": "Adults: 1 tablet daily."
+  },
+  "tuskca": {
+    "brand_name": "Tuskca Cough",
+    "generic_name": "dextromethorphan levomenthol",
+    "manufacturer": "Square Pharmaceuticals PLC",
+    "strength": "Syrup",
+    "price": "৳100.00 per bottle",
+    "indications": ["dry cough", "cough", "throat irritation"],
+    "default_dosage": "Adults: 2 teaspoonfuls (10ml) 3-4 times a day."
+  },
+  "azimas": {
+    "brand_name": "Azimas 500",
+    "generic_name": "azithromycin",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "strength": "500 mg Tablet",
+    "price": "৳45.00",
+    "indications": ["bacterial infection", "severe throat pain", "tonsillitis", "bronchitis"],
+    "default_dosage": "Adults: 1 tablet once daily for 3 to 5 days, as prescribed by a physician."
+  },
+  "empazin": {
+    "brand_name": "Empazin 10",
+    "generic_name": "empagliflozin",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "strength": "10 mg Tablet",
+    "price": "৳30.00",
+    "indications": ["diabetes", "type 2 diabetes", "high blood sugar"],
+    "default_dosage": "As explicitly directed by an endocrinologist."
+  },
+  "vomiting": {
+    "brand_name": "Joytrip",
+    "generic_name": "Meclizine Hydrochloride",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "strength": "25mg",
+    "price": "৳2.50",
+    "indications": ["vomiting", "nausea", "motion sickness", "feeling vomiting"],
+    "default_dosage": "Adults: 1 tablet once daily, or as directed by a physician."
+  },
+  "nausea": {
+    "brand_name": "Omidon",
+    "generic_name": "Domperidone",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "strength": "10mg",
+    "price": "৳4.00",
+    "indications": ["nausea", "vomiting", "acidity", "fullness of stomach"],
+    "default_dosage": "Adults: 1 tablet 3 times daily, 15-30 minutes before meals."
+  }
+}
